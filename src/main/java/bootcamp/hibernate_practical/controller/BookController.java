@@ -50,6 +50,6 @@ public class BookController {
     @GetMapping("/available")
     public List<BookResponse> getAvailableBooks() {
         return bookService.findAvailableBooks();
-    }
+    }   
 
 }
